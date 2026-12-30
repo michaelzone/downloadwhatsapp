@@ -24,7 +24,7 @@
 
 ### WhatsApp 安卓版怎么下载？没有 Google Play 也能安装吗？
 
-可以。用安卓手机点击上方的绿色按钮，进入 [APK 发布页](https://github.com/michaelzone/downloadwhatsapp/releases/tag/APK)。在 **Assets** 里选择 `WhatsApp.apk`，下载完成后，从手机的「下载」文件夹打开它。若系统提示应用有害，请停止安装。
+可以。用安卓手机点击上方的绿色按钮，进入 [APK 发布页](https://github.com/michaelzone/downloadwhatsapp/releases/tag/APK)。在 **Assets** 里选择 `WhatsApp.apk`，下载完成后，从手机的「下载」文件夹打开它。
 
 如果下载到的是 `.zip` 或 `.tar.gz`，说明选中了 **Source code**。无需解压，回到发布页选择 `.apk` 文件即可。
 
